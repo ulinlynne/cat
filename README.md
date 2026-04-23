@@ -8,4 +8,4 @@
 
 <div id="cat"></div>
 
-![cat](cat.png)# cat
+![cat](cat.png)
